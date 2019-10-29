@@ -1,6 +1,1 @@
-Table contents
-=======================
-
-System Guidance for Infrastructure (SGI): `SGI-575 <sgi575/user-guide.rst>`__
-
-
+Test
